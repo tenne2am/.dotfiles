@@ -1,0 +1,10 @@
+{
+    "custom/lock_screen": {
+        "format": "{icon}",        
+        "format-icons": [""],
+        "on-click": "swaylock",
+        "exec": "~/.config/waybar/scripts/get_tooltip.sh waybar.modules.custom.lock_screen.tooltip-format",
+        "return-type": "json",
+        "tooltip": true
+    }
+}
