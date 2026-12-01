@@ -1,6 +1,6 @@
 SHELL := /bin/bash
 uname_os := $(shell uname -s)
-.PHONY: os zsh tig tmux fish lazygit karabiner warp vscode claude
+.PHONY: os zsh tig tmux fish lazygit karabiner warp vscode claude xdg-portal
 temp:
 	@echo If you want help, type '`make help`'
 os:
@@ -62,9 +62,13 @@ hypr:
 	ln -vfs ~/.dotfiles/gui/desktop/hypr ~/.config/
 waybar:
 	ln -vfs ~/.dotfiles/gui/desktop/waybar ~/.config/
+xdg-portal:
+	mkdir -p ~/.config/xdg-desktop-portal ~/.local/share/xdg-desktop-portal/portals
+	ln -vfs ~/.dotfiles/gui/desktop/xdg-desktop-portal/hyprland-portals.conf ~/.config/xdg-desktop-portal/hyprland-portals.conf
+	ln -vfs ~/.dotfiles/gui/desktop/xdg-desktop-portal/portals/gtk.portal ~/.local/share/xdg-desktop-portal/portals/gtk.portal
 alacritty:
 	ln -vfs ~/.dotfiles/gui/terminals/alacritty ~/.config/
-linux-gui: hypr alacritty waybar
+linux-gui: hypr alacritty waybar xdg-portal
 
 keyd:
 	@if ! command -v keyd >/dev/null 2>&1; then \
