@@ -3,7 +3,7 @@
     border-radius: 0;
     font-family: "Fira Code",  FontAwesome;
     font-weight: bold;
-    font-size: 14px;
+    font-size: 12px;
     min-height: 0;
 }
 
@@ -31,20 +31,20 @@ tooltip {
 
 #workspaces {
     background: rgba(8, 7, 10, 0.6);
-    margin: 5px 5px 5px 5px;
-    padding: 6px 5px;
-    border-radius: 18px;
-    margin-top: 7px;
-    margin-bottom: 7px;
-    /* margin-left: 5px;
-    margin-right: 5px; */
+    margin: 3px 3px 3px 3px;
+    padding: 2px 4px;
+    border-radius: 12px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    /* margin-left: 3px;
+    margin-right: 3px; */
     border: 0.5px solid #032412;
 }
 
 #workspaces button {
-    padding: 0px 5px;
-    margin: 0px 3px;
-    border-radius: 16px;
+    padding: 0px 4px;
+    margin: 0px 2px;
+    border-radius: 12px;
     color: #cdd6f4;
     background-color: #2f354a;
     transition: all 0.3s ease-in-out;
@@ -104,10 +104,10 @@ tooltip {
 #custom-swaync {
     background-color: #2f354a;
     margin: 0 0 0 0;
-    padding: 0px 7px 0px 7px;
-    border-radius: 18px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    padding: 0px 6px 0px 6px;
+    border-radius: 12px;
+    margin-top: 5px;
+    margin-bottom: 5px;
     border: none;
 }
 
