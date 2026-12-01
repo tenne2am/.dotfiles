@@ -26,8 +26,8 @@
 		"group/exit",
 		// "custom/wol",
 		"custom/tailscale",
-		"custom/updates",
-		"custom/github"
+		"custom/updates"
+		// "custom/github"
 	],
     "modules-right": [
 		"custom/media",
