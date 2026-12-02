@@ -133,8 +133,12 @@ alias tcpd='sudo tcpdump'
 alias tsk='sudo tshark'
 alias same='sudo tshark'
 alias vbm='VBoxManage'
-if [ `uname` = "Linux" ]; then
+if [ -n "$WAYLAND_DISPLAY" ] || [ "$XDG_SESSION_TYPE" = "wayland" ]; then
+  alias pbcopy='wl-copy'
+  alias pbpaste='wl-paste'
+elif [ `uname` = "Linux" ]; then
   alias pbcopy='xsel --clipboard --input'
+  alias pbpaste='xsel --clipboard --output'
 fi
 
 #
